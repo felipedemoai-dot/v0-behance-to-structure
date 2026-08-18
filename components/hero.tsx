@@ -55,9 +55,9 @@ export function Hero() {
 
       <div className="mx-auto mt-12 flex w-full max-w-[1500px] flex-col gap-4 md:mt-16 md:flex-row md:items-end md:justify-between">
         <p className="max-w-md text-pretty text-sm leading-relaxed text-muted-foreground">
-          Felipe Gaete Vilches — Director Creativo con un cuarto de siglo
-          alineando negocio y cultura para marcas regionales y globales en redes
-          internacionales.
+          Felipe Gaete V. — Consultor y Director creativo estratégico, con más
+          de 25 años intentando conectar el negocio con la cultura para marcas
+          regionales y globales en agencias internacionales.
         </p>
         <a
           href="#contacto"
