@@ -1,12 +1,12 @@
 const PROJECTS = [
   {
     num: '01',
-    title: 'Expertos en Carnes',
+    title: 'Tottus Black',
     client: 'Tottus',
-    year: '2018',
-    role: 'Dirección Creativa · Campaña integrada',
+    year: '2022',
+    role: 'Dirección Creativa · Campaña Integrada',
     description:
-      'Campaña con producción audiovisual de primer nivel junto a Francis Mallmann que posicionó a Tottus como referente de calidad en productos frescos, con proyección regional.',
+      'Campaña con producción audiovisual de primer nivel que posicionó a Tottus como referente de calidad en productos premium, con proyección regional.',
     image: '/images/work-asado.png',
     tags: ['Brand', 'Film', 'Retail'],
     span: 'md:col-span-7',
@@ -22,30 +22,6 @@ const PROJECTS = [
     image: '/images/work-sneaker.png',
     tags: ['Concepto', 'Social', 'Cultura'],
     span: 'md:col-span-5',
-  },
-  {
-    num: '03',
-    title: 'Beauty, Fashion & Wellness',
-    client: 'Ecosistema Falabella',
-    year: '2012 — 2025',
-    role: 'Dirección Creativa · ATL · Digital · Social',
-    description:
-      'Trece años liderando la dirección creativa del ecosistema Falabella con un equipo de más de 20 personas, en campañas integradas con activación en TV, OOH, digital y social.',
-    image: '/images/work-fashion.png',
-    tags: ['Liderazgo', 'Integrada', 'Regional'],
-    span: 'md:col-span-5',
-  },
-  {
-    num: '04',
-    title: 'Sistemas de Identidad',
-    client: 'Consultoría independiente',
-    year: '2025 —',
-    role: 'Brand Strategy · Arquitectura de mensajes',
-    description:
-      'Procesos de lanzamiento, transformación y reposicionamiento de marca: posicionamiento, arquitectura de mensajes y sistemas de identidad, con IA generativa integrada al proceso creativo.',
-    image: '/images/hero-2.png',
-    tags: ['Strategy', 'Branding', 'IA'],
-    span: 'md:col-span-7',
   },
 ]
 

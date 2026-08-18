@@ -1,11 +1,13 @@
-const STATS = [
-  { value: '25', label: 'años de oficio' },
-  { value: '20+', label: 'personas lideradas' },
-  { value: '6', label: 'redes internacionales' },
+const JURY = [
+  { name: 'Effie', country: 'Chile' },
+  { name: 'PHNX', country: 'USA' },
+  { name: 'WINA', country: 'Colombia' },
+  { name: 'FICE', country: 'Mexico' },
+  { name: 'FIAP', country: 'Argentina' },
+  { name: 'AD STARS', country: 'Corea' },
+  { name: 'ACHAP', country: 'Chile' },
+  { name: 'WAVE', country: 'Brasil' },
 ]
-
-const JURY = ['ADSTARS', 'FIAP', 'WAVE', 'FICE', 'WINA', 'PHNX AdForum', 'ACHAP']
-const AWARDS = ['FIAP', 'El Ojo de Iberoamérica', 'FICE', 'WINA', 'ACHAP']
 
 export function AboutSection() {
   return (
@@ -49,46 +51,23 @@ export function AboutSection() {
               Prolam Y&amp;R (VML), Promoplan y consultoría independiente.
             </p>
 
-            {/* Stats */}
-            <div className="mt-10 grid grid-cols-3 gap-4 border-t border-border pt-8">
-              {STATS.map((s) => (
-                <div key={s.label}>
-                  <div className="text-4xl font-bold tracking-tight md:text-6xl">
-                    {s.value}
-                  </div>
-                  <div className="mt-1 text-xs uppercase tracking-wide text-muted-foreground">
-                    {s.label}
-                  </div>
-                </div>
-              ))}
-            </div>
-
             {/* Recognition */}
-            <div className="mt-10 grid grid-cols-1 gap-8 border-t border-border pt-8 sm:grid-cols-2">
-              <div>
-                <h3 className="font-serif text-sm italic text-muted-foreground">
-                  Jurado creativo internacional
-                </h3>
-                <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
-                  {JURY.map((j) => (
-                    <li key={j} className="text-sm font-semibold text-foreground">
-                      {j}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h3 className="font-serif text-sm italic text-muted-foreground">
-                  Premios obtenidos
-                </h3>
-                <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
-                  {AWARDS.map((a) => (
-                    <li key={a} className="text-sm font-semibold text-foreground">
-                      {a}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            <div className="mt-10 border-t border-border pt-8">
+              <h3 className="font-serif text-sm italic text-muted-foreground">
+                Jurado Creativo Internacional
+              </h3>
+              <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-4">
+                {JURY.map((j) => (
+                  <li key={`${j.name}-${j.country}`} className="flex flex-col gap-0.5">
+                    <span className="text-base font-semibold text-foreground">
+                      {j.name}
+                    </span>
+                    <span className="text-xs uppercase tracking-wide text-muted-foreground">
+                      {j.country}
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>
